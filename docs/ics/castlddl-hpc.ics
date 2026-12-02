@@ -8,8 +8,30 @@ X-WR-CALNAME:castlDDL - High performance computing\, computational biology
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:DS-hpdc-2027-abstract-0@castlddl
+DTSTAMP:20261202T095748Z
+DTSTART:20270112T115959Z
+DTEND:20270112T115959Z
+SUMMARY:HPDC 2027 abstract deadline
+DESCRIPTION:ACM Symposium on High-Performance Parallel and Distributed Comp
+ uting\nCCF A\nPublished deadline: 2027-01-11 23:59 AoE\nhttps://hpdc.sci.u
+ tah.edu/2027/
+URL:https://hpdc.sci.utah.edu/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:DS-hpdc-2027-paper-0@castlddl
+DTSTAMP:20261202T095748Z
+DTSTART:20270119T115959Z
+DTEND:20270119T115959Z
+SUMMARY:HPDC 2027 paper deadline
+DESCRIPTION:ACM Symposium on High-Performance Parallel and Distributed Comp
+ uting\nCCF A\nPublished deadline: 2027-01-18 23:59 AoE\nhttps://hpdc.sci.u
+ tah.edu/2027/
+URL:https://hpdc.sci.utah.edu/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:DS-ics-2027-abstract-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20261202T115959Z
 DTEND:20261202T115959Z
 SUMMARY:ICS 2027 abstract deadline
@@ -19,7 +41,7 @@ URL:https://klab-ai3.github.io/ics2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DS-ics-2027-paper-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20261208T115959Z
 DTEND:20261208T115959Z
 SUMMARY:ICS 2027 paper deadline
@@ -29,7 +51,7 @@ URL:https://klab-ai3.github.io/ics2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:MX-ismb-2027-paper-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20270115T115900Z
 DTEND:20270115T115900Z
 SUMMARY:ISMB 2027 paper deadline (Proceedings\; conditional acceptance: Mar
@@ -41,19 +63,30 @@ DESCRIPTION:International Conference on Intelligent Systems for Molecular B
 URL:https://www.iscb.org/ismbeccb2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:MX-recomb-2027-abstract-0@castlddl
-DTSTAMP:20261115T182142Z
-DTSTART:20261029T115959Z
-DTEND:20261029T115959Z
-SUMMARY:RECOMB 2027 abstract deadline
-DESCRIPTION:International Conference on Research inComputational Molecular 
- Biology\nCCF B\nPublished deadline: 2026-10-28 23:59 AoE\nhttps://recomb.o
- rg/recomb2027/
-URL:https://recomb.org/recomb2027/
+UID:SE-ispass-2027-abstract-0@castlddl
+DTSTAMP:20261202T095748Z
+DTSTART:20261212T115959Z
+DTEND:20261212T115959Z
+SUMMARY:ISPASS 2027 abstract deadline
+DESCRIPTION:International Symposium on Performance Analysis of Systems and 
+ Software\nCCF C\nPublished deadline: 2026-12-11 23:59 AoE\nhttps://ispass.
+ org/2027/
+URL:https://ispass.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-ispass-2027-paper-0@castlddl
+DTSTAMP:20261202T095748Z
+DTSTART:20261219T115959Z
+DTEND:20261219T115959Z
+SUMMARY:ISPASS 2027 paper deadline
+DESCRIPTION:International Symposium on Performance Analysis of Systems and 
+ Software\nCCF C\nPublished deadline: 2026-12-18 23:59 AoE\nhttps://ispass.
+ org/2027/
+URL:https://ispass.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:MX-recomb-2027-paper-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20261105T115959Z
 DTEND:20261105T115959Z
 SUMMARY:RECOMB 2027 paper deadline
@@ -64,7 +97,7 @@ URL:https://recomb.org/recomb2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DS-spaa-2027-abstract-1@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20270123T115959Z
 DTEND:20270123T115959Z
 SUMMARY:SPAA 2027 abstract deadline (Cycle 2)
@@ -74,7 +107,7 @@ URL:https://spaa.acm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:DS-spaa-2027-paper-1@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20270130T115959Z
 DTEND:20270130T115959Z
 SUMMARY:SPAA 2027 paper deadline (Cycle 2)

@@ -7,8 +7,30 @@ X-WR-CALNAME:castlDDL - Parallel I/O\, file and storage systems
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:DS-hpdc-2027-abstract-0@castlddl
+DTSTAMP:20261202T095748Z
+DTSTART:20270112T115959Z
+DTEND:20270112T115959Z
+SUMMARY:HPDC 2027 abstract deadline
+DESCRIPTION:ACM Symposium on High-Performance Parallel and Distributed Comp
+ uting\nCCF A\nPublished deadline: 2027-01-11 23:59 AoE\nhttps://hpdc.sci.u
+ tah.edu/2027/
+URL:https://hpdc.sci.utah.edu/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:DS-hpdc-2027-paper-0@castlddl
+DTSTAMP:20261202T095748Z
+DTSTART:20270119T115959Z
+DTEND:20270119T115959Z
+SUMMARY:HPDC 2027 paper deadline
+DESCRIPTION:ACM Symposium on High-Performance Parallel and Distributed Comp
+ uting\nCCF A\nPublished deadline: 2027-01-18 23:59 AoE\nhttps://hpdc.sci.u
+ tah.edu/2027/
+URL:https://hpdc.sci.utah.edu/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:DS-ics-2027-abstract-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20261202T115959Z
 DTEND:20261202T115959Z
 SUMMARY:ICS 2027 abstract deadline
@@ -18,7 +40,7 @@ URL:https://klab-ai3.github.io/ics2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DS-ics-2027-paper-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20261208T115959Z
 DTEND:20261208T115959Z
 SUMMARY:ICS 2027 paper deadline
@@ -28,7 +50,7 @@ URL:https://klab-ai3.github.io/ics2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-osdi-2027-abstract-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20261201T225959Z
 DTEND:20261201T225959Z
 SUMMARY:OSDI 2027 abstract deadline
@@ -39,7 +61,7 @@ URL:https://www.usenix.org/conference/osdi27
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-osdi-2027-paper-0@castlddl
-DTSTAMP:20261115T182142Z
+DTSTAMP:20261202T095748Z
 DTSTART:20261208T225959Z
 DTEND:20261208T225959Z
 SUMMARY:OSDI 2027 paper deadline
@@ -47,5 +69,15 @@ DESCRIPTION:USENIX Symposium on Operating Systems Design and Implementation
  \nCCF A\nPublished deadline: 2026-12-08 22:59 UTC\nhttps://www.usenix.org/
  conference/osdi27
 URL:https://www.usenix.org/conference/osdi27
+END:VEVENT
+BEGIN:VEVENT
+UID:DS-atc-2027-paper-0@castlddl
+DTSTAMP:20261202T095748Z
+DTSTART:20270120T115959Z
+DTEND:20270120T115959Z
+SUMMARY:SIGOPS ATC 2027 paper deadline
+DESCRIPTION:ACM SIGOPS Annual Technical Conference\nCCF A\nPublished deadli
+ ne: 2027-01-19 23:59 AoE\nhttps://atc.sigops.org/2027/
+URL:https://atc.sigops.org/2027/
 END:VEVENT
 END:VCALENDAR
