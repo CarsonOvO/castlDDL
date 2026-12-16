@@ -7,8 +7,30 @@ X-WR-CALNAME:castlDDL - Parallel I/O\, file and storage systems
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:DS-fast-2028-paper-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270317T115959Z
+DTEND:20270317T115959Z
+SUMMARY:FAST 2028 paper deadline (Spring deadline\; USENIX preliminary CFP)
+DESCRIPTION:USENIX Conference on File and Storage Technologies\nCCF A\nPubl
+ ished deadline: 2027-03-16 23:59 AoE\nhttps://www.usenix.org/conference/fa
+ st28
+URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
+UID:DS-fast-2028-paper-1@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270908T115959Z
+DTEND:20270908T115959Z
+SUMMARY:FAST 2028 paper deadline (Fall deadline\; USENIX preliminary CFP)
+DESCRIPTION:USENIX Conference on File and Storage Technologies\nCCF A\nPubl
+ ished deadline: 2027-09-07 23:59 AoE\nhttps://www.usenix.org/conference/fa
+ st28
+URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
 UID:DS-hpdc-2027-abstract-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270112T115959Z
 DTEND:20270112T115959Z
 SUMMARY:HPDC 2027 abstract deadline
@@ -19,7 +41,7 @@ URL:https://hpdc.sci.utah.edu/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DS-hpdc-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270119T115959Z
 DTEND:20270119T115959Z
 SUMMARY:HPDC 2027 paper deadline
@@ -30,7 +52,7 @@ URL:https://hpdc.sci.utah.edu/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DS-ics-2027-abstract-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261202T115959Z
 DTEND:20261202T115959Z
 SUMMARY:ICS 2027 abstract deadline
@@ -40,7 +62,7 @@ URL:https://klab-ai3.github.io/ics2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DS-ics-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261208T115959Z
 DTEND:20261208T115959Z
 SUMMARY:ICS 2027 paper deadline
@@ -50,7 +72,7 @@ URL:https://klab-ai3.github.io/ics2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-osdi-2027-abstract-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261201T225959Z
 DTEND:20261201T225959Z
 SUMMARY:OSDI 2027 abstract deadline
@@ -61,7 +83,7 @@ URL:https://www.usenix.org/conference/osdi27
 END:VEVENT
 BEGIN:VEVENT
 UID:SE-osdi-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261208T225959Z
 DTEND:20261208T225959Z
 SUMMARY:OSDI 2027 paper deadline
@@ -71,8 +93,30 @@ DESCRIPTION:USENIX Symposium on Operating Systems Design and Implementation
 URL:https://www.usenix.org/conference/osdi27
 END:VEVENT
 BEGIN:VEVENT
+UID:DS-sc-2027-abstract-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270326T115959Z
+DTEND:20270326T115959Z
+SUMMARY:SC 2027 abstract deadline
+DESCRIPTION:International Conference for High Performance Computing\, Netwo
+ rking\, Storage\, and Analysis\nCCF A\nPublished deadline: 2027-03-25 23:5
+ 9 AoE\nhttps://sc27.supercomputing.org/
+URL:https://sc27.supercomputing.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:DS-sc-2027-paper-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270402T115959Z
+DTEND:20270402T115959Z
+SUMMARY:SC 2027 paper deadline
+DESCRIPTION:International Conference for High Performance Computing\, Netwo
+ rking\, Storage\, and Analysis\nCCF A\nPublished deadline: 2027-04-01 23:5
+ 9 AoE\nhttps://sc27.supercomputing.org/
+URL:https://sc27.supercomputing.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:DS-atc-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270120T115959Z
 DTEND:20270120T115959Z
 SUMMARY:SIGOPS ATC 2027 paper deadline

@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:DB-apweb-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270310T115959Z
 DTEND:20270310T115959Z
 SUMMARY:APWeb-WAIM 2027 paper deadline
@@ -20,7 +20,7 @@ URL:https://conferences.sigappfr.org/apweb2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-apweb-2027-paper-1@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270515T115959Z
 DTEND:20270515T115959Z
 SUMMARY:APWeb-WAIM 2027 paper deadline
@@ -31,7 +31,7 @@ URL:https://conferences.sigappfr.org/apweb2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-dasfaa-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261126T115959Z
 DTEND:20261126T115959Z
 SUMMARY:DASFAA 2027 paper deadline (Research papers)
@@ -40,8 +40,30 @@ DESCRIPTION:Database Systems for Advanced Applications\nCCF B\nPublished de
 URL:https://dasfaa2027.github.io/
 END:VEVENT
 BEGIN:VEVENT
+UID:DB-pkdd-2027-abstract-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270306T115959Z
+DTEND:20270306T115959Z
+SUMMARY:ECML-PKDD 2027 abstract deadline (Research track)
+DESCRIPTION:European Conference on Machine Learning and 25th Principles and
+  Practice of Knowledge Discovery in Databases\nCCF B\nPublished deadline: 
+ 2027-03-05 23:59 AoE\nhttps://ecmlpkdd.org/2027/
+URL:https://ecmlpkdd.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:DB-pkdd-2027-paper-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270313T115959Z
+DTEND:20270313T115959Z
+SUMMARY:ECML-PKDD 2027 paper deadline (Research track)
+DESCRIPTION:European Conference on Machine Learning and 25th Principles and
+  Practice of Knowledge Discovery in Databases\nCCF B\nPublished deadline: 
+ 2027-03-12 23:59 AoE\nhttps://ecmlpkdd.org/2027/
+URL:https://ecmlpkdd.org/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:DB-eswc-2027-abstract-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261211T115959Z
 DTEND:20261211T115959Z
 SUMMARY:ESWC 2027 abstract deadline (Research track\; rebuttal period Janua
@@ -52,7 +74,7 @@ URL:https://2027.eswc-conferences.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-eswc-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261218T115959Z
 DTEND:20261218T115959Z
 SUMMARY:ESWC 2027 paper deadline (Research track\; rebuttal period January 
@@ -62,19 +84,8 @@ DESCRIPTION:European Semantic Web Conference\nCCF C\nPublished deadline: 20
 URL:https://2027.eswc-conferences.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:DB-icde-2027-paper-1@castlddl
-DTSTAMP:20261202T095748Z
-DTSTART:20261112T010000Z
-DTEND:20261112T010000Z
-SUMMARY:ICDE 2027 paper deadline (second round\; notification date is appro
- ximate)
-DESCRIPTION:IEEE International Conference on Data Engineering\nCCF A\nPubli
- shed deadline: 2026-11-11 17:00 PT\nhttps://icde2027.github.io/
-URL:https://icde2027.github.io/
-END:VEVENT
-BEGIN:VEVENT
 UID:DB-icdm-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270607T115959Z
 DTEND:20270607T115959Z
 SUMMARY:ICDM 2027 paper deadline (Full papers\; dates are tentative and sub
@@ -85,7 +96,7 @@ URL:https://icdm2027-website.onrender.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:HI-icwsm-2027-paper-2@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270116T115959Z
 DTEND:20270116T115959Z
 SUMMARY:ICWSM 2027 paper deadline (3rd Full-paper Deadline)
@@ -95,7 +106,7 @@ URL:https://www.icwsm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-mdm-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270126T115959Z
 DTEND:20270126T115959Z
 SUMMARY:MDM 2027 paper deadline
@@ -106,7 +117,7 @@ URL:https://mdm2027.github.io/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-pakdd-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261205T115959Z
 DTEND:20261205T115959Z
 SUMMARY:PAKDD 2027 paper deadline
@@ -117,7 +128,7 @@ URL:https://www.pakdd2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-pods-2027-abstract-1@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261204T115959Z
 DTEND:20261204T115959Z
 SUMMARY:PODS 2027 abstract deadline (Second Submission Cycle)
@@ -127,7 +138,7 @@ URL:https://2027.sigmod.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-pods-2027-paper-1@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261211T115959Z
 DTEND:20261211T115959Z
 SUMMARY:PODS 2027 paper deadline (Second Submission Cycle)
@@ -136,8 +147,28 @@ DESCRIPTION:ACM Symposium on Principles of Database Systems\nCCF B\nPublish
 URL:https://2027.sigmod.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:DB-recsys-2027-abstract-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270402T115959Z
+DTEND:20270402T115959Z
+SUMMARY:RecSys 2027 abstract deadline
+DESCRIPTION:ACM Conference on Recommender Systems\nCCF B\nPublished deadlin
+ e: 2027-04-01 23:59 AoE\nhttps://recsys.acm.org/recsys27/
+URL:https://recsys.acm.org/recsys27/
+END:VEVENT
+BEGIN:VEVENT
+UID:DB-recsys-2027-paper-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270409T115959Z
+DTEND:20270409T115959Z
+SUMMARY:RecSys 2027 paper deadline
+DESCRIPTION:ACM Conference on Recommender Systems\nCCF B\nPublished deadlin
+ e: 2027-04-08 23:59 AoE\nhttps://recsys.acm.org/recsys27/
+URL:https://recsys.acm.org/recsys27/
+END:VEVENT
+BEGIN:VEVENT
 UID:DB-sigir-2027-abstract-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270115T115959Z
 DTEND:20270115T115959Z
 SUMMARY:SIGIR 2027 abstract deadline
@@ -148,7 +179,7 @@ URL:https://sigir2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-sigir-2027-paper-0@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270122T115959Z
 DTEND:20270122T115959Z
 SUMMARY:SIGIR 2027 paper deadline
@@ -158,8 +189,54 @@ DESCRIPTION:International Conference on Research on Development in Informat
 URL:https://sigir2027.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:DB-sstd-2027-abstract-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20261214T115959Z
+DTEND:20261214T115959Z
+SUMMARY:SSTD 2027 abstract deadline (Round 1\; Regular research papers\; ex
+ tended from November 29 / December 6\, 2026\; notification January 2027 (T
+ BD))
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nCCF C\nPu
+ blished deadline: 2026-12-13 23:59 AoE\nhttps://sstdconf27.github.io/
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:DB-sstd-2027-paper-0@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20261220T115959Z
+DTEND:20261220T115959Z
+SUMMARY:SSTD 2027 paper deadline (Round 1\; Regular research papers\; exten
+ ded from November 29 / December 6\, 2026\; notification January 2027 (TBD)
+ )
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nCCF C\nPu
+ blished deadline: 2026-12-19 23:59 AoE\nhttps://sstdconf27.github.io/
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:DB-sstd-2027-abstract-1@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270405T115959Z
+DTEND:20270405T115959Z
+SUMMARY:SSTD 2027 abstract deadline (Round 2\; Regular research papers\; no
+ tification June 2027 (TBD))
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nCCF C\nPu
+ blished deadline: 2027-04-04 23:59 AoE\nhttps://sstdconf27.github.io/
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:DB-sstd-2027-paper-1@castlddl
+DTSTAMP:20261216T052835Z
+DTSTART:20270412T115959Z
+DTEND:20270412T115959Z
+SUMMARY:SSTD 2027 paper deadline (Round 2\; Regular research papers\; notif
+ ication June 2027 (TBD))
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nCCF C\nPu
+ blished deadline: 2027-04-11 23:59 AoE\nhttps://sstdconf27.github.io/
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
 UID:DB-vldb-2027-abstract-8@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261126T010000Z
 DTEND:20261126T010000Z
 SUMMARY:VLDB 2027 abstract deadline
@@ -169,7 +246,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-vldb-2027-paper-8@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261202T010000Z
 DTEND:20261202T010000Z
 SUMMARY:VLDB 2027 paper deadline
@@ -179,7 +256,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-vldb-2027-abstract-9@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261226T010000Z
 DTEND:20261226T010000Z
 SUMMARY:VLDB 2027 abstract deadline
@@ -189,7 +266,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-vldb-2027-paper-9@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270102T010000Z
 DTEND:20270102T010000Z
 SUMMARY:VLDB 2027 paper deadline
@@ -199,7 +276,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-vldb-2027-abstract-10@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270126T010000Z
 DTEND:20270126T010000Z
 SUMMARY:VLDB 2027 abstract deadline
@@ -209,7 +286,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-vldb-2027-paper-10@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270202T010000Z
 DTEND:20270202T010000Z
 SUMMARY:VLDB 2027 paper deadline
@@ -219,7 +296,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-vldb-2027-abstract-11@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270226T010000Z
 DTEND:20270226T010000Z
 SUMMARY:VLDB 2027 abstract deadline
@@ -229,7 +306,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-vldb-2027-paper-11@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20270302T010000Z
 DTEND:20270302T010000Z
 SUMMARY:VLDB 2027 paper deadline
@@ -239,7 +316,7 @@ URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:DB-wsdm-2027-paper-1@castlddl
-DTSTAMP:20261202T095748Z
+DTSTAMP:20261216T052835Z
 DTSTART:20261118T115959Z
 DTEND:20261118T115959Z
 SUMMARY:WSDM 2027 paper deadline (Short Paper)
